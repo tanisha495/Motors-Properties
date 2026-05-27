@@ -1,0 +1,1525 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>M&P ASSOCIATES - Premium Pre-Owned Cars | Delhi</title>
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons for high fidelity iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Main Style Sheet processed through Vite -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary-brand': '#003B9A',
+              'secondary-brand': '#0F172A',
+              'accent-brand': '#006BFF',
+              'bg-brand': '#F4F7FB',
+              'text-brand': '#081A3A',
+              'slate-150': '#E8EEF7',
+              'slate-350': '#CBD5E1',
+              'slate-450': '#7C8AA5',
+              'slate-705': '#334155',
+              'emerald-250': 'rgba(16, 185, 129, 0.25)',
+              'amber-450': '#F59E0B'
+            },
+            spacing: {
+              '4.5': '1.125rem'
+            },
+            scale: {
+              '98': '0.98'
+            },
+            boxShadow: {
+              'xs': '0 1px 2px rgba(15, 23, 42, 0.06)'
+            }
+          }
+        }
+      };
+    </script>
+     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Core Application Javascript -->
+    <script src="./script.js" defer></script>
+    
+  </head>
+  <body class="bg-bg-brand text-text-brand antialiased selection:bg-accent-brand selection:text-white pb-16 md:pb-0">
+    <div id="homepage-wrapper" class="transition-opacity duration-300">
+
+    <!-- SECTION 1: TOP CONTACT BAR -->
+    <div id="top-contact-bar" class="bg-primary-brand text-white text-xs py-2 px-4 shadow-inner">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+        <div class="flex flex-wrap justify-center items-center gap-x-4 gap-y-1 text-center font-light hide-scrollbar overflow-x-auto whitespace-nowrap w-full md:w-auto">
+          <a href="tel:+919953443103" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 font-medium">
+            <i class="fa-solid fa-phone text-xs"></i>
+            <span>+91 9953443103</span>
+          </a>
+          <span class="hidden md:inline text-slate-400">|</span>
+          <span class="flex items-center gap-1.5">
+            <i class="fa-solid fa-location-dot text-xs text-amber-400"></i>
+            <span>Sec-3, Rohini, Delhi, India</span>
+          </span>
+          <span class="hidden md:inline text-slate-400">|</span>
+          <span class="flex items-center gap-1.5 text-slate-300">
+            <i class="fa-regular fa-clock text-xs"></i>
+            <span>10:00 AM - 08:00 PM (Mon-Sun)</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-4 text-sm">
+          <a href="https://www.instagram.com/motors_properties_official?igsh=MXFtZ2Q5Y2Y0NDA3aw==" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram" class="hover:text-amber-400 transition-colors">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Facebook" class="hover:text-amber-400 transition-colors">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: HEADER / NAVIGATION -->
+    <header id="sticky-header" class="sticky top-0 z-50 bg-white shadow-sm border-b border-blue-50 transition-all duration-300 py-3 md:py-4 px-4">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        
+        <!-- Logo Area with premium Car graphic -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="relative w-12 h-12 flex items-center justify-center overflow-hidden rounded-full shadow-md bg-slate-900 border border-slate-100 group-hover:scale-105 transition-transform duration-300">
+            <img src="./assets/logo.png" 
+                 onerror="
+                   if (!this.imgAttempts) { this.imgAttempts = 1; }
+                   if (this.imgAttempts === 1) {
+                     this.imgAttempts = 2;
+                     this.src = 'input_file_1.png';
+                   } else if (this.imgAttempts === 2) {
+                     this.imgAttempts = 3;
+                     this.src = '/input_file_0.png';
+                   } else if (this.imgAttempts === 3) {
+                     this.imgAttempts = 4;
+                     this.src = 'input_file_0.png';
+                   } else if (this.imgAttempts === 4) {
+                     this.imgAttempts = 5;
+                     this.src = '/input_file_2.png';
+                   } else if (this.imgAttempts === 5) {
+                     this.imgAttempts = 6;
+                     this.src = 'input_file_2.png';
+                   }
+                 "
+                 class="w-full h-full object-cover" 
+                 alt="M&P Associates Logo" 
+                 referrerPolicy="no-referrer" />
+          </div>
+          <div>
+            <div class="flex items-center gap-1">
+              <span class="font-extrabold text-lg md:text-xl text-primary-brand tracking-tight group-hover:text-accent-brand transition-colors block leading-none">M&P ASSOCIATES</span>
+            </div>
+            <span class="text-[9px] font-bold tracking-widest text-accent-brand uppercase block mt-0.5 leading-none">Premium Pre-Owned Cars</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu Links -->
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="#home" class="nav-link font-semibold text-sm text-text-brand hover:text-accent-brand transition-colors py-1 active">Home</a>
+          <a href="#cars" class="nav-link font-semibold text-sm text-text-brand hover:text-accent-brand transition-colors py-1">Featured Cars</a>
+          <a href="#sell-with-us" class="nav-link font-semibold text-sm text-text-brand hover:text-accent-brand transition-colors py-1">Sell Your Car</a>
+          <a href="#about" class="nav-link font-semibold text-sm text-text-brand hover:text-accent-brand transition-colors py-1">Why Choose Us</a>
+          <a href="#contact" class="nav-link font-semibold text-sm text-text-brand hover:text-accent-brand transition-colors py-1">Contact Us</a>
+        </nav>
+
+        <!-- Right Side Button "Call Now" (Desktop) -->
+        <div class="hidden lg:flex items-center">
+          <a href="tel:+919953443103" class="pulse-button cta-call-btn bg-accent-brand text-white hover:bg-primary-brand font-bold text-sm px-5 py-2.5 rounded-xl shadow-md shadow-blue-200 flex items-center gap-2 transition-all">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call Now 9953443103</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button (Hamburger) -->
+        <button id="mobile-menu-btn" class="lg:hidden flex flex-col justify-center gap-1.5 w-10 h-10 p-2.5 rounded-xl border border-slate-100 hover:bg-slate-50 relative z-50 focus:outline-none" aria-label="Toggle Navigation Menu">
+          <span class="w-full h-0.5 bg-text-brand rounded-full transition-all duration-300 line-1"></span>
+          <span class="w-full h-0.5 bg-text-brand rounded-full transition-all duration-300 line-2"></span>
+          <span class="w-full h-0.5 bg-text-brand rounded-full transition-all duration-300 line-3"></span>
+        </button>
+      </div>
+
+      <!-- Slide down Mobile Menu Drawer -->
+      <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white pt-24 px-6 flex flex-col justify-between">
+        <nav class="flex flex-col gap-5 text-center mt-4">
+          <a href="#home" class="mobile-menu-link text-xl font-bold text-text-brand border-b border-slate-50 pb-3" style="text-shadow: 0 0 1px rgba(0,0,0,0.02);">Home</a>
+          <a href="#cars" class="mobile-menu-link text-xl font-bold text-text-brand border-b border-slate-50 pb-3">Featured Cars</a>
+          <a href="#sell-with-us" class="mobile-menu-link text-xl font-bold text-text-brand border-b border-slate-50 pb-3">Sell Your Car</a>
+          <a href="#about" class="mobile-menu-link text-xl font-bold text-text-brand border-b border-slate-50 pb-3">Why Choose Us</a>
+          <a href="#contact" class="mobile-menu-link text-xl font-bold text-text-brand border-b border-slate-50 pb-3">Contact Us</a>
+        </nav>
+        <div class="mb-10 flex flex-col gap-3">
+          <a href="tel:+919953443103" class="cta-call-btn w-full pulse-button bg-accent-brand text-white text-center font-bold py-4 rounded-xl flex items-center justify-center gap-2">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call Now 9953443103</span>
+          </a>
+          <a href="https://wa.me/919953443103?text=Hello%20M%26P%20Associates%2C%20I%20am%20interested%20in%20your%20certified%20used%20cars." target="_blank" rel="noopener noreferrer" class="cta-whatsapp-btn w-full bg-emerald-600 text-white text-center font-bold py-4 rounded-xl flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>WhatsApp Us</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 3: HERO SECTION -->
+    <section id="home" class="relative min-h-[85vh] md:min-h-[88vh] lg:min-h-[92vh] py-20 pb-28 flex items-center justify-center overflow-hidden bg-slate-950">
+      <!-- Dynamic Fallback Image System: prioritizes user uploaded chat attachments, falls back to stunning cinematic showroom photo -->
+      <img id="hero-bg-image" 
+           src="./assets/hero-showroom.png"
+           onerror="
+             if (!this.imgAttempts) { this.imgAttempts = 1; }
+             if (this.imgAttempts === 1) {
+               this.imgAttempts = 2;
+               this.src = './assets/hero-showroom.png';
+             } else if (this.imgAttempts === 2) {
+               this.imgAttempts = 3;
+               this.src = './assets/hero-showroom.png';
+             } else if (this.imgAttempts === 3) {
+               this.imgAttempts = 4;
+               this.src = './assets/hero-showroom.png';
+             } else if (this.imgAttempts === 4) {
+               this.imgAttempts = 5;
+               this.src = './assets/hero-showroom.png';
+             } else if (this.imgAttempts === 5) {
+               this.imgAttempts = 6;
+               this.src = './assets/hero-showroom.png';
+             }
+           "
+           referrerPolicy="no-referrer"
+           class="absolute inset-0 w-full h-full object-cover select-none pointer-events-none z-0 opacity-100" 
+           alt="M&P Associates Showroom Background" />
+
+      <!-- Deep carbon shadow overlay for optimal high contrast white text rendering, carefully transparent in the center to keep showroom cars highly visible -->
+      <div 
+              class="absolute inset-0 z-10 pointer-events-none"
+              style="
+                background:
+                  radial-gradient(circle at center, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.18) 38%, rgba(0,0,0,0.52) 100%),
+                  linear-gradient(to bottom, rgba(2,6,23,0.68) 0%, rgba(2,6,23,0.22) 36%, rgba(2,6,23,0.18) 58%, rgba(2,6,23,0.72) 100%),
+                  linear-gradient(to right, rgba(2,6,23,0.55) 0%, rgba(2,6,23,0.08) 28%, rgba(2,6,23,0.08) 72%, rgba(2,6,23,0.55) 100%);
+              ">
+            </div>
+      
+      <!-- Radial premium lighting glow accents -->
+      <div class="absolute top-[15%] left-[25%] w-80 h-80 bg-blue-500/10 rounded-full blur-3xl z-10"></div>
+      <div class="absolute bottom-[15%] right-[25%] w-96 h-96 bg-accent-brand/5 rounded-full blur-3xl z-10"></div>
+
+      <div class="max-w-4xl mx-auto px-6 relative z-20 w-full flex flex-col items-center justify-center text-center">
+        
+        <!-- Elegant Glass Tag Badge to replace redundant stacked text logo header -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 backdrop-blur-md border border-white/10 mb-8 select-none shadow-lg shadow-black/10 hero-stagger">
+          <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+          <span class="text-slate-200 font-extrabold text-[10px] md:text-xs tracking-[0.3em] uppercase">DELHI'S PREMIER CERTIFIED DEALERSHIP</span>
+        </div>
+
+        <!-- Main Display Header -->
+        <h1 class="hero-stagger text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-none text-white select-none" 
+            style="text-shadow: 0 4px 25px rgba(0, 0, 0, 0.95); font-family: 'Poppins', sans-serif;">
+          M&P ASSOCIATES
+        </h1>
+
+        <!-- Aligned Subheading - Premium Gold Branding Slogan matching dealership theme -->
+        <p class="hero-stagger text-amber-400 font-extrabold text-xs sm:text-sm md:text-base lg:text-lg tracking-[0.25em] uppercase mt-3 md:mt-4 select-none" 
+           style="text-shadow: 0 4px 12px rgba(0, 0, 0, 0.95);">
+          MOTORS & PROPERTIES
+        </p>
+
+        <!-- Core Tagline Request -->
+        <p class="hero-stagger text-slate-100 font-extrabold text-xl sm:text-2xl md:text-4xl lg:text-5xl tracking-wide mt-5 mb-3 select-none"
+           style="text-shadow: 0 4px 15px rgba(0, 0, 0, 0.95); font-family: 'Poppins', sans-serif;">
+          100% Non-Accidental Cars
+        </p>
+
+        <!-- Dynamic Descriptive reassurance text under core tagline according to it -->
+        <p class="hero-stagger text-slate-200 font-semibold text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl mt-1 mb-2 select-none"
+           style="text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);">
+          Finance Facility Available
+        </p>
+        <p class="hero-stagger text-amber-400 font-bold text-xs sm:text-sm md:text-base tracking-wider mb-12 select-none inline-flex items-center gap-1.5"
+           style="text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);">
+          •E.M.I. options available•
+        </p>
+
+        <!-- Highly Polished Responsive Action Row -->
+        <div class="hero-stagger flex flex-col sm:flex-row items-center justify-center gap-4.5 w-full max-w-2xl px-4">
+          <!-- Explore Cars Button (Solid Light) -->
+          <a href="#cars" class="w-full sm:w-auto bg-white hover:bg-slate-50 text-primary-brand font-extrabold text-xs md:text-sm px-10 py-4.5 rounded-full shadow-xl hover:-translate-y-1 hover:shadow-black/40 active:translate-y-0 active:scale-98 transition-all duration-300 flex items-center justify-center gap-2">
+            <span>Explore Cars</span>
+          </a>
+
+          <!-- WhatsApp Inquiry (Translucent Glassmorphic) -->
+          <a href="https://wa.me/919953443103?text=Hello%20M%26P%20Associates%2C%20I%20am%20interested%20in%20your%20certified%20used%20cars." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="cta-whatsapp-btn w-full sm:w-auto border border-white/30 bg-black/40 hover:bg-black/60 text-white font-extrabold text-xs md:text-sm px-10 py-4.5 rounded-full shadow-xl hover:-translate-y-1 hover:shadow-black/40 active:translate-y-0 active:scale-98 transition-all duration-300 backdrop-blur-md flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
+            <span>WhatsApp Inquiry</span>
+          </a>
+
+          <!-- Call Now Button (Translucent Glassmorphic) -->
+          <a href="tel:+919953443103" 
+             class="cta-call-btn w-full sm:w-auto border border-white/30 bg-black/40 hover:bg-black/60 text-white font-extrabold text-xs md:text-sm px-10 py-4.5 rounded-full shadow-xl hover:-translate-y-1 hover:shadow-black/40 active:translate-y-0 active:scale-98 transition-all duration-300 backdrop-blur-md flex items-center justify-center gap-2">
+            <i class="fa-solid fa-phone text-xs text-sky-400"></i>
+            <span>Call Now</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FEATURE HIGHLIGHT STRIP (Bento style 2x2 grid overlapping Hero) -->
+    <div id="features" class="relative z-20 px-4 -mt-10 mx-auto max-w-5xl">
+      <div class="bg-white rounded-3xl p-6 md:p-8 card-shadow grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 border border-blue-50/50">
+        
+        <!-- Block 1 -->
+        <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3 md:gap-4 p-2">
+          <div class="bg-blue-50 text-accent-brand p-3 rounded-full flex items-center justify-center w-12 h-12 shrink-0 shadow-inner">
+            <i class="fa-solid fa-file-contract text-lg"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-xs uppercase tracking-wide text-primary-brand">EASY FINANCE</h3>
+            <p class="text-slate-400 text-[11px] leading-relaxed mt-1">Hassle-free Paperwork</p>
+          </div>
+        </div>
+
+        <!-- Block 2 -->
+        <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3 md:gap-4 p-2 border-l-0 sm:border-l border-slate-100 sm:pl-4">
+          <div class="bg-blue-50 text-accent-brand p-3 rounded-full flex items-center justify-center w-12 h-12 shrink-0 shadow-inner">
+            <i class="fa-solid fa-car text-lg"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-xs uppercase tracking-wide text-primary-brand">USED CARS</h3>
+            <p class="text-slate-400 text-[11px] leading-relaxed mt-1">Best Deals Guaranteed</p>
+          </div>
+        </div>
+
+        <!-- Block 3 -->
+        <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3 md:gap-4 p-2 border-l-0 lg:border-l border-white lg:border-slate-100">
+          <div class="bg-blue-50 text-accent-brand p-3 rounded-full flex items-center justify-center w-12 h-12 shrink-0 shadow-inner">
+            <i class="fa-solid fa-shield-halved text-lg"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-xs uppercase tracking-wide text-primary-brand">HONEST DEALS</h3>
+            <p class="text-slate-400 text-[11px] leading-relaxed mt-1">No Fake Promises</p>
+          </div>
+        </div>
+
+        <!-- Block 4 -->
+        <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3 md:gap-4 p-2 border-l-0 sm:border-l border-slate-100 sm:pl-4">
+          <div class="bg-blue-50 text-accent-brand p-3 rounded-full flex items-center justify-center w-12 h-12 shrink-0 shadow-inner">
+            <i class="fa-solid fa-truck-fast text-lg"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-xs uppercase tracking-wide text-primary-brand">PAN INDIA DELIVERY</h3>
+            <p class="text-slate-400 text-[11px] leading-relaxed mt-1">Safe & Secure Delivery</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+
+    <!-- SECTION 6: FEATURED USED CARS Carousel Area -->
+    <section id="cars" class="py-16 md:py-24 bg-gradient-to-tr from-slate-50 to-blue-50/30 border-t border-b border-blue-100/30 reveal-fade">
+      <div class="max-w-7xl mx-auto px-4">
+        
+        <div class="flex justify-between items-end mb-8 md:mb-12">
+          <div>
+            <span class="text-accent-brand uppercase tracking-widest text-[10px] font-extrabold block">BEST DEALS ON WHEELS</span>
+            <h2 class="text-2xl md:text-3xl lg:text-3xl font-extrabold text-primary-brand tracking-tight mt-1">FEATURED USED CARS</h2>
+          </div>
+          
+          <div class="flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap justify-end">
+            <!-- Price Sort Dropdown -->
+            <div class="relative inline-block">
+              <select id="price-sort-select" class="text-xs font-extrabold text-slate-705 bg-white border border-slate-200 px-3 py-2 pr-8 rounded-xl focus:outline-none focus:ring-2 focus:ring-accent-brand/20 focus:border-accent-brand cursor-pointer shadow-xs appearance-none">
+                <option value="default">Default Order</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+              </select>
+              <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-405">
+                <i class="fa-solid fa-chevron-down text-[10px]"></i>
+              </div>
+            </div>
+
+            <!-- Navigation link -->
+            <button id="view-all-cars-btn" class="text-xs sm:text-sm font-extrabold text-accent-brand hover:text-primary-brand transition-colors hover:underline flex items-center gap-1.5 focus:outline-none cursor-pointer">
+              <span id="view-all-text">View All Cars →</span>
+            </button>
+            <!-- Slider buttons -->
+            <div id="carousel-controls" class="flex items-center gap-2">
+              <button id="carousel-prev" class="carousel-btn w-10 h-10 rounded-full bg-white text-primary-brand hover:bg-primary-brand hover:text-white flex items-center justify-center shadow-md border border-slate-100 focus:outline-none" aria-label="Previous Slide">
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+              <button id="carousel-next" class="carousel-btn w-10 h-10 rounded-full bg-white text-primary-brand hover:bg-primary-brand hover:text-white flex items-center justify-center shadow-md border border-slate-100 focus:outline-none" aria-label="Next Slide">
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel wrapper, horizontally scrollable with desktop transition -->
+        <div id="cars-carousel" class="flex overflow-x-auto snap-x snap-mandatory gap-6 hide-scrollbar pb-6 select-none -mx-4 px-4 lg:mx-0 lg:px-0">
+          
+          <!-- Car Card 1: Creta -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car1.2.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="Pre owned HYUNDAI CRETA" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2015 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">HYUNDAI CRETA</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2015</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 59K Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹4.90 Lakh</span>
+                <button type="button" data-car-id="HYUNDAI_CRETA" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 2: endeavour -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car2.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="Second Hand FORD ENDEAVOUR" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2019 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">FORD ENDEAVOUR</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2019</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 1.26K Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹18.90 Lakh</span>
+                <button type="button" data-car-id="FORD_ENDEAVOUR" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 3: RENAULT DUSTER -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car3.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1525609004556-c46c7d6cf0a3?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="Used Honda City Sedan" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2018 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">RENAULT DUSTER</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 68k Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹4.85 Lakh</span>
+                <button type="button" data-car-id="RENAULT_DUSTER" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 4: TOYOTA FORTUNER -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car4.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="TOYOTA_FORTUNER " 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2017 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">TOYOTA FORTUNER</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2019</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 1.40K Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹21.50 Lakh</span>
+                <button type="button" data-car-id="TOYOTA_FORTUNER" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Car Card 5: Innova crysta 18 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car5.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="INNOVA CRYSTA" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2018 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">INNOVA CRYSTA</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 1.05K Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹12 Lakh</span>
+                <button type="button" data-car-id="INNOVA_CRYSTA" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 6: HONDA_CITY -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car6.2.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="HONDA CITY" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2018 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">HONDA CITY</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 55000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹4.10 Lakh</span>
+                <button type="button" data-car-id="HONDA_CITY" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 7: HYUNDAI CRETA 22 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car7.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="HYUNDAI CRETA 2" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2022 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">HYUNDAI CRETA</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i>2022</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 60000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹12 Lakh</span>
+                <button type="button" data-car-id="HYUNDAI_CRETA_22" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 8: GRAND VITARA -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car8.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="GRAND VITARA" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2023 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">GRAND VITARA</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2023</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 30000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹10.50 Lakh</span>
+                <button type="button" data-car-id="GRAND_VITARA" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 9: INNOVA_CRYSTA_18 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/ car9.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="INNOVA_CRYSTA_18" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2018 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">INNOVA CRYSTA 2.4 G MT</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 60000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹11.50 Lakh</span>
+                <button type="button" data-car-id="INNOVA_CRYSTA_18" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 10: FORD ENDEAVOUR  -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car10.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="FORD ENDEAVOUR" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2019 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">FORD ENDEAVOUR</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2019</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 1,10,000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹16.75 Lakh</span>
+                <button type="button" data-car-id="FORD_ENDEAVOUR_19" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 11: INNOVA_CRYSTA_17 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car11.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="INNOVA_CRYSTA_17" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2017 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">INNOVA CRYSTA</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2017</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 1.70k Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹11.75 Lakh</span>
+                <button type="button" data-car-id="INNOVA_CRYSTA_17" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 12: JEEP COMPASS 18 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car12.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt=" JEEP COMPASS 18" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2018 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">JEEP COMPASS</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 88000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹8.50 Lakh</span>
+                <button type="button" data-car-id="JEEP_COMPASS_18" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 13: JEEP COMPASS 19 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car13.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt=" JEEP COMPASS 19" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2019 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">JEEP COMPASS</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2019</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 56000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹9.50 Lakh</span>
+                <button type="button" data-car-id="JEEP_COMPASS_19" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 14: SWIFT_DZIRE -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car14.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt=" SWIFT_DZIRE" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2019 PETROL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">SWIFT DZIRE</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2017</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i> PETROL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 53000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹4.50 Lakh</span>
+                <button type="button" data-car-id="SWIFT_DZIRE" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+           <!-- Car Card 15: TOYOTA_FORTUNER_20 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car15.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt=" TOYOTA_FORTUNER_20" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2020 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">TOYOTA FORTUNER</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2020</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 83000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹25.50 Lakh</span>
+                <button type="button" data-car-id="TOYOTA_FORTUNER_20" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 16: TOYOTA_FORTUNER_18 -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car16.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt=" TOYOTA_FORTUNER_18" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2018 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">TOYOTA FORTUNER</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 1.05k Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹22.50 Lakh</span>
+                <button type="button" data-car-id="TOYOTA_FORTUNER_18" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 17: SCORPIO -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car17.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="SCORPIO" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2022 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">SCORPIO N</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i>2022</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i>55000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹17.50 Lakh</span>
+                <button type="button" data-car-id="SCORPIO" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 18: KIA CARENS -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car18.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="KIA_CARENS" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2022 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">KIA CARENS</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 30000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹14.50 Lakh</span>
+                <button type="button" data-car-id="KIA_CARENS" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Car Card 19: KIA SELTOS -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car19.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="KIA_SELTOS" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2020 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">KIA SELTOS</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2018</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 77000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹8.75 Lakh</span>
+                <button type="button" data-car-id="KIA_SELTOS" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+         <!-- Car Card 20: ERTIGA -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car20.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="ERTIGA" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2013 CNG
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">ERTIGA</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2013</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>CNG</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 72000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹3.50 Lakh</span>
+                <button type="button" data-car-id="ERTIGA" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+           <!-- Car Card 21: MAHINDRA MARAZZO -->
+          <div class="car-card card snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-3xl p-4 border border-blue-50/50 card-shadow cursor-pointer transition-all duration-300">
+            <div class="relative overflow-hidden rounded-2xl aspect-[4/3] w-full bg-slate-150">
+              <img 
+                src="./assets/car21.1.jpeg" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&w=600&q=80'" 
+                referrerPolicy="no-referrer"
+                alt="MAHINDRA MARAZZO" 
+                class="w-full h-full object-cover zoom-image" 
+              />
+              <span class="absolute top-3 left-3 bg-primary-brand text-white text-[9px] font-bold tracking-wider px-3 py-1.5 rounded-full uppercase">
+                2019 DIESEL
+              </span>
+            </div>
+            <div class="pt-4 flex flex-col justify-between h-[110px]">
+              <div>
+                <h3 class="font-extrabold text-base text-text-brand leading-tight">MAHINDRA MARAZZO</h3>
+                <div class="flex gap-2 text-[10px] text-slate-400 font-semibold mt-1.5">
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-calendar-check text-accent-brand"></i> 2019</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gas-pump text-accent-brand"></i>DIESEL</span>
+                  <span>•</span>
+                  <span class="flex items-center gap-1"><i class="fa-solid fa-gauge-high text-accent-brand"></i> 75000 Kms</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between mt-2 pt-2 border-t border-slate-50">
+                <span class="text-primary-brand font-black text-base md:text-lg tracking-tight">₹5.90 Lakh</span>
+                <button type="button" data-car-id="ERTIGA" class="view-details-btn bg-slate-50 hover:bg-blue-100/50 text-accent-brand text-xs font-bold px-3.5 py-2 rounded-xl transition-all flex items-center gap-1 shadow-xs border border-blue-50 focus:outline-none cursor-pointer">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+
+
+
+        </div>
+
+        <!-- Carousel Pagination Dots (Drawn/Updated dynamically in script.js) -->
+        <div id="carousel-dots" class="flex justify-center items-center gap-2.5 mt-6">
+          <span class="w-6 h-2.5 rounded-full bg-primary-brand"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 7: WHY CHOOSE M&P ASSOCIATES -->
+    <section id="about" class="py-16 md:py-24 max-w-7xl mx-auto px-4 reveal-fade">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-accent-brand uppercase tracking-widest text-[10px] font-extrabold block">WHY CHOOSE M&P ASSOCIATES</span>
+        <h2 class="text-2xl md:text-3xl lg:text-3xl font-extrabold text-primary-brand tracking-tight mt-1">WE ENSURE THE BEST EXPERIENCE</h2>
+        <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+          We bring high-end integrity and structured transparency to your search. Here is why we are trusted by thousands of buyers across Delhi India.
+        </p>
+      </div>
+
+      <!-- Bento style choices layout grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="bg-white p-6 rounded-3xl border border-blue-50/50 shadow-md card transition-all duration-300 hover:-translate-y-2 text-center md:text-left">
+          <div class="bg-blue-50 text-accent-brand/90 p-4 rounded-full flex items-center justify-center w-14 h-14 mx-auto md:mx-0 shadow-inner">
+            <i class="fa-solid fa-award text-2xl"></i>
+          </div>
+          <h3 class="font-extrabold text-base text-primary-brand mt-5">Best Prices</h3>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">We negotiate aggressively to secure completely unbeatable market prices for you.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-6 rounded-3xl border border-blue-50/50 shadow-md card transition-all duration-300 hover:-translate-y-2 text-center md:text-left">
+          <div class="bg-blue-50 text-accent-brand/90 p-4 rounded-full flex items-center justify-center w-14 h-14 mx-auto md:mx-0 shadow-inner">
+            <i class="fa-solid fa-circle-check text-2xl"></i>
+          </div>
+          <h3 class="font-extrabold text-base text-primary-brand mt-5">Verified Deals</h3>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Every vehicle's registration history, papers, and physical checklist are 100% verified & legitimate.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-6 rounded-3xl border border-blue-50/50 shadow-md card transition-all duration-300 hover:-translate-y-2 text-center md:text-left">
+          <div class="bg-blue-50 text-accent-brand/90 p-4 rounded-full flex items-center justify-center w-14 h-14 mx-auto md:mx-0 shadow-inner">
+            <i class="fa-solid fa-handshake text-2xl"></i>
+          </div>
+          <h3 class="font-extrabold text-base text-primary-brand mt-5">Easy Process</h3>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Zero hidden charges. Smooth paperwork, seamless ownership, and perfect transparency.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white p-6 rounded-3xl border border-blue-50/50 shadow-md card transition-all duration-300 hover:-translate-y-2 text-center md:text-left">
+          <div class="bg-blue-50 text-accent-brand/90 p-4 rounded-full flex items-center justify-center w-14 h-14 mx-auto md:mx-0 shadow-inner">
+            <i class="fa-solid fa-shield-halved text-2xl"></i>
+          </div>
+          <h3 class="font-extrabold text-base text-primary-brand mt-5">100% non accidental cars</h3>
+          <p class="text-slate-400 text-xs mt-2 leading-relaxed">Each of our certified vehicles undergoes a rigorous multi-point structure check. We guarantee pristine frame integrity and absolutely zero accidental history.</p>
+        </div>
+
+      </div>
+    </section>
+
+   <!-- SECTION 8: BOTTOM CTA SECTION -->
+<section id="sell-with-us" class="py-16 md:py-24 px-4 reveal-fade bg-[#f4f7ff]">
+  <div class="max-w-7xl mx-auto">
+    <div class="relative overflow-hidden rounded-[32px] p-8 md:p-14 min-h-[374px] flex items-center shadow-2xl"
+         style="background: linear-gradient(135deg, #003b9a 0%, #0057d8 50%, #0073ff 100%); box-shadow: 0 28px 70px rgba(0, 59, 154, 0.30);">
+      
+      <div class="absolute inset-0 pointer-events-none"
+           style="background: radial-gradient(circle at 80% 20%, rgba(255,255,255,0.18), transparent 32%), radial-gradient(circle at 90% 90%, rgba(14,165,233,0.45), transparent 40%);">
+      </div>
+
+      <div class="absolute -top-20 -right-20 w-72 h-72 bg-sky-300/20 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-16 w-72 h-72 bg-blue-950/25 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-3xl relative z-10">
+        <span class="text-amber-400 text-[10px] font-extrabold tracking-widest uppercase block">
+          READY TO MAKE A MOVE?
+        </span>
+
+        <h2 class="text-white text-3xl md:text-4xl lg:text-4xl font-extrabold tracking-tight mt-2 leading-tight"
+            style="text-shadow: 0 3px 18px rgba(0,0,0,0.18);">
+          Want to Sell or Exchange Your Car? Let Us Handle It!
+        </h2>
+
+        <p class="text-white/90 text-xs md:text-sm font-normal mt-3 leading-relaxed max-w-lg">
+          We inspect, evaluate, and detail your used cars, guaranteeing serious buyers at verified high market value. Chat with us on WhatsApp or Call our desk right away.
+        </p>
+
+        <div class="sell-cta-button-row flex flex-col sm:flex-row gap-8 mt-8">
+          <a href="tel:+919953443103"
+            class="sell-cta-big-call bg-white text-[#003b9a] hover:bg-slate-50 font-extrabold text-sm px-8 py-4.5 rounded-xl flex items-center justify-center gap-2.5 shadow-lg active:scale-95 transition-all">
+            <i class="fa-solid fa-phone text-base"></i>
+            <span>Call Now 9953443103</span>
+          </a>
+
+          <a href="https://wa.me/919953443103?text=Hello%20M%26P%20Associates%2C%20I%20am%20interested%20in%20your%20certified%20used%20cars."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="sell-cta-big-whatsapp bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm px-8 py-4.5 rounded-xl flex items-center justify-center gap-2.5 shadow-lg active:scale-95 transition-all">
+            <i class="fa-brands fa-whatsapp text-[18px]"></i>
+            <span>WhatsApp Chat with us</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- SECTION 9: FOOTER CONTACT INFO (Bento block layout) -->
+    <footer id="contact" class="bg-primary-brand text-slate-300 py-16 md:py-20 relative border-t-4 border-amber-400">
+      
+      <!-- Bento Info Cards Grid -->
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        
+        <!-- Box 1: Address Info -->
+        <a href="https://maps.google.com/?q=Gagan+Motors,+Shop+No.+1,+Rohini+Sec-3,+Delhi+110085" target="_blank" rel="noopener noreferrer" class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-white/20 transition-all flex items-start gap-4 block">
+          <div class="bg-white/10 text-amber-400 p-3 rounded-xl flex items-center justify-center w-11 h-11 shrink-0">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-sm">Our Showroom Address</h4>
+            <p class="text-slate-300 text-xs leading-relaxed mt-2.5 font-light">
+              Gagan Motors, Shop No. 1, Rohini Sec-3, Opposite J&K Bank, Delhi, India 110085
+            </p>
+            <span class="text-[10px] text-amber-400 flex items-center gap-1 font-semibold mt-3 hover:underline">
+              <i class="fa-solid fa-diamond-turn-right text-[8px]"></i> Open in Google Maps
+            </span>
+          </div>
+        </a>
+
+        <!-- Box 2: Secure Shipping -->
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 flex items-start gap-4">
+          <div class="bg-white/10 text-amber-400 p-3 rounded-xl flex items-center justify-center w-11 h-11 shrink-0">
+            <i class="fa-solid fa-truck-ramp-box"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-sm">PAN India Delivery</h4>
+            <p class="text-slate-300 text-xs leading-relaxed mt-2.5 font-light">
+              We coordinate secure, flatbed towing or professional driving for fully-insured premium used car shipments safely across all states.
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 3: Hours -->
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 flex items-start gap-4">
+          <div class="bg-white/10 text-amber-400 p-3 rounded-xl flex items-center justify-center w-11 h-11 shrink-0">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-sm">Business Operations</h4>
+            <p class="text-slate-300 text-xs leading-relaxed mt-2.5 font-light">
+              10:00 AM - 08:00 PM<br>
+              Monday - Sunday (Open 7 Days)
+            </p>
+            <span class="text-[9px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-1 rounded-sm mt-3 inline-block uppercase tracking-wider font-semibold">
+              Always Open
+            </span>
+          </div>
+        </div>
+
+        <!-- Box 4: Email / Inquiry -->
+        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 flex items-start gap-4">
+          <div class="bg-white/10 text-amber-400 p-3 rounded-xl flex items-center justify-center w-11 h-11 shrink-0">
+            <i class="fa-solid fa-paper-plane"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-white text-sm">Quick Digital Inquiries</h4>
+            <a href="mailto:mnp.associates@gmail.com" class="text-slate-300 hover:text-white transition-colors text-xs mt-2.5 block leading-relaxed break-all font-light">
+              mnp.associates@gmail.com
+            </a>
+            <p class="text-[10px] text-slate-400 leading-normal mt-2.5">
+              Send us your requirement listing and our team will coordinate within 1 hour.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom credits -->
+      <div class="max-w-7xl mx-auto px-4 border-t border-white/10 pt-8 text-center text-[11px] text-slate-400">
+        <p class="font-bold text-slate-300">&copy; 2026 M&P ASSOCIATES - Premium Pre-Owned Cars. All rights reserved.</p>
+        <p class="mt-2 text-slate-500">Deals of Absolute Integrity | Verified Assets | No Fake Promises</p>
+      </div>
+    </footer>
+
+    <!-- SECTION 10: STICKY MOBILE BOTTOM BAR (Only visible on mobile) -->
+    <div id="mobile-sticky-bar" class="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md p-3.5 border-t border-slate-100 flex gap-3.5 shadow-2xl md:hidden">
+      <a href="tel:+919953443103" class="cta-call-btn pulse-button flex-1 bg-amber-400 font-extrabold text-[#003B9A] py-3.5 rounded-xl text-center active:scale-95 transition-all flex items-center justify-center gap-2 text-xs">
+        <i class="fa-solid fa-phone text-sm"></i>
+        <span>Call Now</span>
+      </a>
+      <a href="https://wa.me/919953443103?text=Hello%20M%26P%20Associates%2C%20I%20am%20interested%20in%20your%20certified%20used%20cars." target="_blank" rel="noopener noreferrer" class="cta-whatsapp-btn pulse-wa flex-1 bg-emerald-600 font-extrabold text-white py-3.5 rounded-xl text-center active:scale-95 transition-all flex items-center justify-center gap-2 text-xs">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span>WhatsApp Chat</span>
+      </a>
+    </div>
+
+    <!-- SECTION 11: FLOATING WHATSAPP BUTTON (Breathing/Pulse) -->
+    <!-- <a 
+      href="https://wa.me/919953443103?text=Hello%20M%26P%20Associates%2C%20I%20am%20interested%20in%20your%20certified%20used%20cars." 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      aria-label="Chat with M&P Associates on WhatsApp" 
+      class="fixed bottom-24 right-4 z-40 md:bottom-6 md:right-6 md:z-50 bg-emerald-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:bg-emerald-600 select-none transition-all pulse-wa breathe-animation"
+    >
+      <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a> -->
+
+    </div> <!-- end of homepage-wrapper -->
+
+    <!-- SECTION 12: DYNAMIC CAR DETAILS PAGE (Fidelity New Page Mode) -->
+    <div id="car-details-page-wrapper" class="hidden min-h-screen bg-slate-50 text-slate-800 pb-20 font-['Poppins',_sans-serif]">
+      
+      <!-- Sticky Navigation Bar for Details Page -->
+      <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 py-4 px-4 md:px-8 shadow-xs">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+          <button id="details-back-btn" class="flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-accent-brand bg-slate-100 hover:bg-slate-200 px-4 py-2 rounded-xl transition-all cursor-pointer border border-transparent">
+            <i class="fa-solid fa-arrow-left text-xs"></i>
+            <span>Back to Showroom</span>
+          </button>
+          
+          <div class="flex items-center gap-2 text-right">
+            <span class="font-black text-sm md:text-base tracking-tight text-primary-brand block">M&P ASSOCIATES</span>
+            <span class="text-[9px] font-bold tracking-widest text-[#003B9A] uppercase hidden sm:block">Certified Cars</span>
+          </div>
+        </div>
+      </nav>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 mt-6">
+        
+        <!-- Breadcrumbs -->
+        <div class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
+          <span class="hover:underline cursor-pointer text-slate-600" id="breadcrumb-home">Showroom</span>
+          <i class="fa-solid fa-chevron-right text-[8px] text-slate-350"></i>
+          <span class="hover:underline cursor-pointer text-slate-600" id="breadcrumb-cars">Featured Cars</span>
+          <i class="fa-solid fa-chevron-right text-[8px] text-slate-350"></i>
+          <span class="text-accent-brand font-semibold" id="details-breadcrumb-active">Car Specs</span>
+        </div>
+
+        <!-- Car Profile Hero Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-extrabold tracking-wider uppercase mb-3 border border-emerald-100">
+              <i class="fa-solid fa-circle-check text-xs"></i> 100% Non-Accidental Certified
+            </div>
+            <h1 id="details-car-title" class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 tracking-tight">
+              Toyota Fortuner 2.8L Sigma4
+            </h1>
+            <div class="text-slate-500 text-xs sm:text-sm mt-2 flex flex-wrap items-center gap-3">
+              <span id="details-car-badge-year" class="bg-slate-100 px-2.5 py-1 rounded-md border border-slate-200 font-bold text-slate-700">2019</span>
+              <span class="text-slate-300">•</span>
+              <span id="details-car-badge-fuel" class="font-medium text-slate-600">Diesel</span>
+              <span class="text-slate-300">•</span>
+              <span id="details-car-badge-kms" class="font-medium text-slate-600">59,000 Kms</span>
+              <span class="text-slate-300">•</span>
+              <span id="details-car-badge-owner" class="text-amber-600 font-bold">1st Owner</span>
+            </div>
+          </div>
+          <div class="text-left md:text-right flex flex-col items-start md:items-end shrink-0">
+            <span class="text-slate-450 text-[10px] font-bold tracking-widest uppercase">CONSOLIDATED PRICE</span>
+            <span id="details-car-price" class="text-3xl sm:text-4xl font-black text-accent-brand tracking-tight mt-1">
+              ₹24.90 Lakh
+            </span>
+            <span class="text-slate-400 text-[10px] mt-1 font-semibold">Negotiable at showroom desk</span>
+          </div>
+        </div>
+
+        <!-- Two Column Main Layout: Left = Media and Description, Right = Spec Grid and CTAs -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-10">
+          
+          <!-- LEFT COLUMN: PHOTO GALLERY & DESCRIPTION (7 Cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            
+            <!-- Gallery Section -->
+            <div class="bg-white border border-slate-150 rounded-3xl p-3 md:p-4 shadow-sm">
+              <!-- Main Active Photo Display -->
+              <div class="relative overflow-hidden rounded-2xl aspect-[16/10] bg-slate-50 border border-slate-100 group/gallery">
+                <img id="details-main-gallery-img" src="" class="w-full h-full object-cover transition-all duration-300" alt="Active Vehicle Photo" />
+                <span class="absolute top-4 right-4 bg-slate-950/85 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1.5 rounded-full uppercase border border-white/10 tracking-wider">
+                  Photo <span id="details-photo-current-idx">1</span> 
+                </span>
+                
+                <!-- Quick Navigation Arrows on Hover -->
+                <button id="gallery-prev-arrow" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 border border-slate-200 text-slate-705 shadow-sm hover:scale-110 active:scale-95 flex items-center justify-center opacity-0 group-hover/gallery:opacity-100 transition-all duration-200 focus:outline-none cursor-pointer">
+                  <i class="fa-solid fa-chevron-left text-xs"></i>
+                </button>
+                <button id="gallery-next-arrow" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 border border-slate-200 text-slate-705 shadow-sm hover:scale-110 active:scale-95 flex items-center justify-center opacity-0 group-hover/gallery:opacity-100 transition-all duration-200 focus:outline-none cursor-pointer">
+                  <i class="fa-solid fa-chevron-right text-xs"></i>
+                </button>
+              </div>
+
+              <!-- Small Thumbnails Grid (4-5 Photos) -->
+              <div id="details-thumbnails-grid" class="grid grid-cols-5 gap-2 md:gap-3 mt-4">
+                <!-- Injected dynamically via script -->
+              </div>
+            </div>
+
+            <!-- Car Description Description -->
+            <div class="bg-white p-6 border border-slate-150 rounded-3xl shadow-xs space-y-4">
+              <h2 class="text-base md:text-lg font-bold text-slate-900 tracking-tight flex items-center gap-2">
+                <i class="fa-solid fa-circle-info text-amber-500"></i>
+                <span>Dealer's Certified Note & Details</span>
+              </h2>
+              <div class="p-1">
+                <p id="details-car-description" class="text-slate-600 text-xs sm:text-sm leading-relaxed font-medium">
+                  -
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN: SPEC SHEET & ACTIVE ACTION DESK (5 Cols) -->
+          <div class="lg:col-span-12 xl:col-span-5 space-y-6 lg:sticky lg:top-24 h-fit">
+            
+            <!-- Quick Action Interactive Card (Inquiry Unit) -->
+            <div class="bg-white border border-slate-150 rounded-3xl p-6 shadow-sm relative overflow-hidden">
+              <h3 class="text-xs font-extrabold tracking-widest text-amber-600 uppercase mb-1">INTERESTED IN THIS UNIT?</h3>
+              <h4 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight">Secure This Deal Today</h4>
+              <p class="text-slate-500 text-[11px] leading-relaxed mt-1">Instantly inquire, request details, or schedule a physical checkout at our Rohini showroom.</p>
+              
+              <div class="space-y-3 mt-5">
+                <!-- primary whatsapp CTA -->
+                <a id="details-btn-whatsapp" href="" target="_blank" rel="noopener noreferrer" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 rounded-xl flex items-center justify-center gap-2.5 shadow-md shadow-emerald-250 active:scale-98 transition-all duration-200 text-xs cursor-pointer">
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                  <span>Inquire on WhatsApp</span>
+                </a>
+
+                <!-- primary phone CTA -->
+                <a id="details-btn-phone" href="tel:+919953443103" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-extrabold py-3.5 rounded-xl flex items-center justify-center gap-2.5 active:scale-98 transition-all duration-200 text-xs">
+                  <i class="fa-solid fa-phone text-sm text-amber-450"></i>
+                  <span>Call Booking Desk (9953443103)</span>
+                </a>
+
+                <!-- Test drive CTA -->
+                <a id="details-btn-testdrive" href="" target="_blank" class="w-full bg-blue-50 hover:bg-blue-100 text-accent-brand font-extrabold py-3.5 rounded-xl flex items-center justify-center gap-2.5 active:scale-98 transition-all duration-200 border border-blue-100 text-xs">
+                  <i class="fa-regular fa-calendar-check text-base"></i>
+                  <span>Schedule Test Drive</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Complete Specifications Sheet Matrix -->
+            <div class="bg-white border border-slate-150 rounded-3xl p-5 md:p-6 shadow-sm space-y-4">
+              <h3 class="text-xs font-extrabold text-slate-900 tracking-wider uppercase border-b border-slate-100 pb-3 flex items-center gap-2">
+                <i class="fa-solid fa-gears text-amber-500"></i>
+                <span>Core Vehicle Specifications</span>
+              </h3>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-xs text-slate-650 font-semibold">
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">Transmission</span>
+                  <span id="spec-transmission" class="text-slate-800 font-extrabold block mt-1 text-sm">-</span>
+                </div>
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">Car Year</span>
+                  <span id="spec-year" class="text-slate-800 font-extrabold block mt-1 text-sm">-</span>
+                </div>
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">Variant</span>
+                  <span id="spec-variant" class="text-slate-800 font-extrabold block mt-1 text-sm">-</span>
+                </div>
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">Fuel Type</span>
+                  <span id="spec-fueltype" class="text-slate-800 font-extrabold block mt-1 text-sm">-</span>
+                </div>
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">Color Finish</span>
+                  <span id="spec-color" class="text-slate-800 font-extrabold block mt-1 text-sm">-</span>
+                </div>
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">Owner</span>
+                  <span id="spec-owner" class="text-emerald-600 font-black block mt-1 text-sm">-</span>
+                </div>
+                <div class="border-b border-slate-100 pb-2">
+                  <span class="text-slate-400 block text-[9px] uppercase tracking-wider font-bold">State</span>
+                  <span id="spec-owner" class="text-emerald-600 font-black block mt-1 text-sm">-</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </body>
+</html>

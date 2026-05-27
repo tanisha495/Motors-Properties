@@ -1,0 +1,1155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary-brand: #003B9A;
+  --color-accent-brand: #006BFF;
+  --color-bg-brand: #F4F7FF;
+  --color-text-brand: #0B1B3D;
+  
+  --font-sans: 'Poppins', sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+}
+
+/* Custom Base Configurations */
+html {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+  background-color: #F4F7FF;
+  color: #0B1B3D;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Glassmorphism & Soft Shadows */
+.card-shadow {
+  box-shadow: 0 10px 30px -5px rgba(0, 59, 154, 0.06), 0 4px 12px -2px rgba(0, 59, 154, 0.04);
+}
+
+.card:hover {
+  box-shadow: 0 20px 40px -10px rgba(0, 59, 154, 0.12), 0 8px 16px -4px rgba(0, 59, 154, 0.08);
+}
+
+/* Scroll Behavior Tweaks */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+/* Smooth Image Scale on Hover */
+.zoom-container {
+  overflow: hidden;
+}
+.zoom-image {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card:hover .zoom-image {
+  transform: scale(1.08);
+}
+
+/* Pulser for CTA Buttons */
+@keyframes pulse-call {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 107, 255, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(0, 107, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 107, 255, 0);
+  }
+}
+
+.pulse-button {
+  animation: pulse-call 2s infinite;
+}
+
+@keyframes pulse-whatsapp {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(34, 197, 94, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+  }
+}
+
+.pulse-wa {
+  animation: pulse-whatsapp 2s infinite;
+}
+
+/* Floating WhatsApp Breathing */
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    transform: scale(1.08) translateY(-4px);
+  }
+}
+
+.breathe-animation {
+  animation: breathe 3s ease-in-out infinite;
+}
+
+/* Intersection Observer Scroll Reveal */
+.reveal-fade {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s cubic-bezier(0.215, 0.610, 0.355, 1), transform 0.8s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.reveal-fade.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Header Shrink on Scroll */
+header.scrolled {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 20px -10px rgba(0, 59, 154, 0.08);
+}
+
+/* Hero Underline Stroke Accent Animation */
+.underline-accent {
+  position: relative;
+}
+.underline-accent::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100px;
+  height: 4px;
+  background-color: #006BFF;
+  border-radius: 2px;
+}
+
+/* Active Navigation Indicators */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #006BFF;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Hero Text Fade-In-Up Staggered Base */
+.hero-stagger {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-stagger:nth-child(1) { animation-delay: 0.1s; }
+.hero-stagger:nth-child(2) { animation-delay: 0.3s; }
+.hero-stagger:nth-child(3) { animation-delay: 0.5s; }
+.hero-stagger:nth-child(4) { animation-delay: 0.7s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Hamburger Menu Line Rotations */
+.nav-open .line-1 {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-open .line-2 {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.nav-open .line-3 {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Carousel Overlay Gradients */
+.carousel-btn {
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.carousel-btn:hover {
+  transform: scale(1.1);
+}
+.carousel-btn:active {
+  transform: scale(0.9);
+}
+
+/* Pill Hover Scale */
+.pill-hover {
+  transition: all 0.3s ease;
+}
+.pill-hover:hover {
+  background-color: #003B9A;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Restore original premium header/button proportions */
+#top-contact-bar {
+  background: #003B9A !important;
+  color: #ffffff !important;
+}
+
+#sticky-header {
+  background: #ffffff !important;
+}
+
+#sticky-header .pulse-button,
+.cta-call-btn.bg-accent-brand {
+  background: #006BFF !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 18px rgba(0, 107, 255, 0.25) !important;
+}
+
+#sticky-header .pulse-button:hover,
+.cta-call-btn.bg-accent-brand:hover {
+  background: #003B9A !important;
+}
+
+.hero-stagger.flex a {
+  min-height: 52px;
+  min-width: 180px;
+  padding: 0.95rem 2.35rem !important;
+  border-radius: 9999px !important;
+}
+
+/* Hero action buttons spacing fix */
+#home .hero-stagger.flex {
+  gap: 1.35rem !important;
+  row-gap: 1.35rem !important;
+  column-gap: 1.35rem !important;
+}
+
+#home .hero-stagger.flex a {
+  margin: 0 !important;
+}
+
+#home h1 {
+  letter-spacing: -0.04em;
+}
+
+#home {
+  min-height: calc(100vh - 86px);
+}
+
+@media (max-width: 640px) {
+    .hero-stagger.flex {
+    gap: 1.55rem !important;
+    row-gap: 1.55rem !important;
+  }
+
+  .hero-stagger.flex a {
+    min-width: 100%;
+  }
+}
+
+
+/* Featured cars colour/font restore */
+#featured-cars,
+#cars,
+section:has(#cars-carousel) {
+  background: #f4f7ff !important;
+}
+
+#featured-cars h2,
+#cars h2,
+section:has(#cars-carousel) h2 {
+  color: #003b9a !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.03em !important;
+}
+
+#featured-cars .text-primary-brand,
+#cars .text-primary-brand,
+section:has(#cars-carousel) .text-primary-brand {
+  color: #003b9a !important;
+}
+
+#featured-cars .text-accent-brand,
+#cars .text-accent-brand,
+section:has(#cars-carousel) .text-accent-brand {
+  color: #006bff !important;
+}
+
+#cars-carousel .card {
+  background: #ffffff !important;
+  border: 1px solid rgba(232, 238, 247, 0.95) !important;
+  border-radius: 1.5rem !important;
+  box-shadow: 0 18px 45px rgba(0, 59, 154, 0.08) !important;
+  overflow: hidden !important;
+}
+
+#cars-carousel .card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 26px 60px rgba(0, 59, 154, 0.14) !important;
+}
+
+#cars-carousel .card h3,
+#cars-carousel .card .car-title {
+  color: #0b1b3d !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+}
+
+#cars-carousel .card .text-slate-400,
+#cars-carousel .card .text-slate-450,
+#cars-carousel .card .text-slate-500 {
+  color: #7c8aa5 !important;
+}
+
+#cars-carousel .card .text-lg,
+#cars-carousel .card .text-xl,
+#cars-carousel .card .text-2xl,
+#cars-carousel .card .font-black {
+  color: #003b9a !important;
+}
+
+#cars-carousel .card .absolute.top-4,
+#cars-carousel .card span[class*="absolute"][class*="top"] {
+  background: #003b9a !important;
+  color: #ffffff !important;
+  border-radius: 9999px !important;
+  padding: 0.45rem 0.85rem !important;
+  font-size: 0.68rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  box-shadow: 0 8px 18px rgba(0, 59, 154, 0.24) !important;
+}
+
+#cars-carousel .card button,
+#cars-carousel .card a[href*="#"],
+#cars-carousel .card .view-details-btn {
+  background: #f8fbff !important;
+  color: #0b1b3d !important;
+  border: 1px solid #e8eef7 !important;
+  border-radius: 9999px !important;
+  font-weight: 700 !important;
+}
+
+#cars-carousel .card button:hover,
+#cars-carousel .card .view-details-btn:hover {
+  background: #003b9a !important;
+  color: #ffffff !important;
+}
+
+#cars-carousel svg,
+#cars-carousel i {
+  color: #006bff !important;
+}
+
+#cars-carousel img {
+  border-radius: 1rem !important;
+}
+
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl {
+  background: linear-gradient(135deg, #003b9a 0%, #006bff 100%) !important;
+  color: #ffffff !important;
+  border-radius: 2rem !important;
+  box-shadow: 0 28px 70px rgba(0, 59, 154, 0.28) !important;
+  border: 0 !important;
+}
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl h2,
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl p,
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl span,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl h2,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl p,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl span {
+  color: #ffffff !important;
+}
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl .text-yellow-400,
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl .text-amber-400,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl .text-yellow-400,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl .text-amber-400 {
+  color: #fbbf24 !important;
+}
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl a[href^="tel"],
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"] {
+  background: #ffffff !important;
+  color: #003b9a !important;
+  border: 0 !important;
+  min-height: 58px !important;
+  padding: 1rem 2rem !important;
+  border-radius: 0.8rem !important;
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.14) !important;
+  font-weight: 800 !important;
+}
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl a[href*="wa.me"],
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] {
+  background: #059669 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  min-height: 58px !important;
+  padding: 1rem 2rem !important;
+  border-radius: 0.8rem !important;
+  box-shadow: 0 14px 28px rgba(5, 150, 105, 0.22) !important;
+  font-weight: 800 !important;
+}
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl a[href^="tel"] i,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"] i {
+  color: #003b9a !important;
+}
+
+section:has(.fa-whatsapp):has(.fa-phone) .rounded-3xl a[href*="wa.me"] i,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] i {
+  color: #ffffff !important;
+}
+
+footer,
+.footer,
+#contact,
+section:has(.fa-map-marked-alt),
+section:has(.fa-paper-plane):has(.fa-clock) {
+  background: #003b9a !important;
+  color: #ffffff !important;
+  border-top: 4px solid #fbbf24 !important;
+}
+
+footer h3,
+footer h4,
+footer p,
+footer span,
+footer a,
+.footer h3,
+.footer h4,
+.footer p,
+.footer span,
+.footer a,
+#contact h3,
+#contact h4,
+#contact p,
+#contact span,
+#contact a,
+section:has(.fa-map-marked-alt) h3,
+section:has(.fa-map-marked-alt) h4,
+section:has(.fa-map-marked-alt) p,
+section:has(.fa-map-marked-alt) span,
+section:has(.fa-map-marked-alt) a,
+section:has(.fa-paper-plane):has(.fa-clock) h3,
+section:has(.fa-paper-plane):has(.fa-clock) h4,
+section:has(.fa-paper-plane):has(.fa-clock) p,
+section:has(.fa-paper-plane):has(.fa-clock) span,
+section:has(.fa-paper-plane):has(.fa-clock) a {
+  color: #ffffff !important;
+}
+
+footer .bg-white,
+.footer .bg-white,
+#contact .bg-white,
+section:has(.fa-map-marked-alt) .bg-white,
+section:has(.fa-paper-plane):has(.fa-clock) .bg-white {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  box-shadow: none !important;
+}
+
+footer .text-accent-brand,
+footer .text-yellow-400,
+footer .text-amber-400,
+.footer .text-accent-brand,
+.footer .text-yellow-400,
+.footer .text-amber-400,
+#contact .text-accent-brand,
+#contact .text-yellow-400,
+#contact .text-amber-400,
+section:has(.fa-map-marked-alt) .text-accent-brand,
+section:has(.fa-map-marked-alt) .text-yellow-400,
+section:has(.fa-map-marked-alt) .text-amber-400,
+section:has(.fa-paper-plane):has(.fa-clock) .text-accent-brand,
+section:has(.fa-paper-plane):has(.fa-clock) .text-yellow-400,
+section:has(.fa-paper-plane):has(.fa-clock) .text-amber-400 {
+  color: #fbbf24 !important;
+}
+
+footer .bg-accent-brand,
+.footer .bg-accent-brand,
+#contact .bg-accent-brand,
+section:has(.fa-map-marked-alt) .bg-accent-brand,
+section:has(.fa-paper-plane):has(.fa-clock) .bg-accent-brand {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+footer .bg-emerald-50,
+.footer .bg-emerald-50,
+#contact .bg-emerald-50,
+section:has(.fa-map-marked-alt) .bg-emerald-50,
+section:has(.fa-paper-plane):has(.fa-clock) .bg-emerald-50 {
+  background: rgba(16, 185, 129, 0.16) !important;
+  color: #6ee7b7 !important;
+  border: 1px solid rgba(110, 231, 183, 0.18) !important;
+}
+
+footer .border-slate-200,
+.footer .border-slate-200,
+#contact .border-slate-200,
+section:has(.fa-map-marked-alt) .border-slate-200,
+section:has(.fa-paper-plane):has(.fa-clock) .border-slate-200 {
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+
+/* Final fix: Sell/Exchange CTA exact premium blue card layout */
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) {
+  background: #f4f7ff !important;
+  padding: 5.5rem 1.5rem !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl {
+  position: relative !important;
+  isolation: isolate !important;
+  max-width: 74.75rem !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 4.75rem 3.25rem !important;
+  min-height: 374px !important;
+  display: flex !important;
+  align-items: center !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 1.6rem !important;
+  background:
+    radial-gradient(circle at 73% 28%, rgba(255, 255, 255, 0.16) 0, rgba(255, 255, 255, 0) 34%),
+    radial-gradient(circle at 84% 72%, rgba(0, 107, 255, 0.55) 0, rgba(0, 107, 255, 0) 38%),
+    linear-gradient(135deg, #003b9a 0%, #004fc4 48%, #0073ff 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 22px 50px rgba(0, 59, 154, 0.24) !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  background:
+    linear-gradient(90deg, rgba(0, 20, 80, 0.12), rgba(255, 255, 255, 0.05)),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 52px) !important;
+  opacity: 0.55 !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl > div {
+  width: 100% !important;
+  max-width: 47rem !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl h2,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl h3,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl p,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl span {
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl [class*="tracking"],
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl .text-yellow-400,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl .text-amber-400 {
+  color: #fbbf24 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.68rem !important;
+  font-weight: 800 !important;
+  line-height: 1.1 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 1rem !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl h2 {
+  color: #ffffff !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 800 !important;
+  font-size: clamp(2rem, 3vw, 3.15rem) !important;
+  line-height: 1.16 !important;
+  letter-spacing: -0.045em !important;
+  max-width: 48rem !important;
+  margin: 0 0 1rem 0 !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl p {
+  color: rgba(255, 255, 255, 0.84) !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.95rem !important;
+  line-height: 1.58 !important;
+  font-weight: 400 !important;
+  max-width: 43rem !important;
+  margin: 0 !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl .flex,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl div:has(> a[href^="tel"]):has(> a[href*="wa.me"]) {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1rem !important;
+  flex-wrap: wrap !important;
+  margin-top: 2rem !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"],
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.7rem !important;
+  min-height: 54px !important;
+  padding: 0.95rem 1.65rem !important;
+  border: 0 !important;
+  border-radius: 0.55rem !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.88rem !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"] {
+  min-width: 232px !important;
+  background: #ffffff !important;
+  color: #003b9a !important;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16) !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] {
+  min-width: 248px !important;
+  background: #059669 !important;
+  color: #ffffff !important;
+  box-shadow: 0 14px 30px rgba(5, 150, 105, 0.25) !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"] *,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"] i,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"] svg {
+  color: #003b9a !important;
+  fill: #003b9a !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] *,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] i,
+section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] svg {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  opacity: 1 !important;
+}
+
+@media (max-width: 768px) {
+  section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) {
+    padding: 3.5rem 1rem !important;
+  }
+
+  section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl {
+    padding: 3rem 1.5rem !important;
+    min-height: auto !important;
+    border-radius: 1.25rem !important;
+  }
+
+  section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl h2 {
+    font-size: 2rem !important;
+  }
+
+  section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href^="tel"],
+  section:has(a[href^="tel:+919953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+}
+
+
+/* Emergency override: Sell/Exchange CTA visible blue card fix */
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]),
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]),
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) {
+  background: #f4f7ff !important;
+  padding: 5rem 1rem !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl {
+  position: relative !important;
+  overflow: hidden !important;
+  width: min(100%, 1196px) !important;
+  max-width: 1196px !important;
+  min-height: 374px !important;
+  margin: 0 auto !important;
+  padding: 4.6rem 3.3rem !important;
+  display: flex !important;
+  align-items: center !important;
+  border: 0 !important;
+  border-radius: 28px !important;
+  background: linear-gradient(135deg, #003b9a 0%, #0059d8 52%, #0073ff 100%) !important;
+  background-color: #004fc4 !important;
+  box-shadow: 0 24px 55px rgba(0, 59, 154, 0.28) !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl::after,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl::after,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  pointer-events: none !important;
+  background:
+    radial-gradient(circle at 74% 30%, rgba(255, 255, 255, 0.14), transparent 35%),
+    radial-gradient(circle at 84% 78%, rgba(0, 107, 255, 0.5), transparent 36%) !important;
+  z-index: 0 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl > *,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl > *,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl > * {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl h2,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl h2,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl h2 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: clamp(2.2rem, 3.2vw, 3.2rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.16 !important;
+  letter-spacing: -0.045em !important;
+  max-width: 760px !important;
+  margin-bottom: 1rem !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl p,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl p,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl p {
+  color: rgba(255, 255, 255, 0.86) !important;
+  opacity: 1 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+  font-weight: 400 !important;
+  max-width: 620px !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl span,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl span,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl span {
+  opacity: 1 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl [class*="tracking"],
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl [class*="tracking"],
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl [class*="tracking"] {
+  color: #fbbf24 !important;
+  opacity: 1 !important;
+  font-size: 0.68rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl .flex,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl .flex,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl .flex {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1rem !important;
+  flex-wrap: wrap !important;
+  margin-top: 2rem !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="9953443103"],
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl a[href*="9953443103"],
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl a[href*="9953443103"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.7rem !important;
+  min-width: 232px !important;
+  min-height: 54px !important;
+  padding: 0.95rem 1.65rem !important;
+  border-radius: 10px !important;
+  border: 0 !important;
+  background: #ffffff !important;
+  color: #003b9a !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.88rem !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16) !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"],
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl a[href*="whatsapp"],
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl a[href*="wa.me"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.7rem !important;
+  min-width: 248px !important;
+  min-height: 54px !important;
+  padding: 0.95rem 1.65rem !important;
+  border-radius: 10px !important;
+  border: 0 !important;
+  background: #059669 !important;
+  color: #ffffff !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.88rem !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  box-shadow: 0 14px 30px rgba(5, 150, 105, 0.25) !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="9953443103"] *,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl a[href*="9953443103"] *,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl a[href*="9953443103"] * {
+  color: #003b9a !important;
+  fill: #003b9a !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl a[href*="wa.me"] *,
+section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl a[href*="whatsapp"] *,
+section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl a[href*="wa.me"] * {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  opacity: 1 !important;
+}
+
+@media (max-width: 768px) {
+  section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl,
+  section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl,
+  section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl {
+    padding: 3rem 1.5rem !important;
+    min-height: auto !important;
+    border-radius: 22px !important;
+  }
+
+  section:has(a[href*="9953443103"]):has(a[href*="wa.me"]) .rounded-3xl a,
+  section:has(a[href*="9953443103"]):has(a[href*="whatsapp"]) .rounded-3xl a,
+  section:has(a[href*="9953443103"]):has(.fa-whatsapp) .rounded-3xl a {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+}
+
+
+/* Actual fix: target the CTA by WhatsApp link only because the call link/phone selector is not matching */
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]),
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]),
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) {
+  position: relative !important;
+  overflow: hidden !important;
+  width: min(100%, 1196px) !important;
+  max-width: 1196px !important;
+  min-height: 374px !important;
+  margin: 0 auto !important;
+  padding: 4.6rem 3.3rem !important;
+  display: flex !important;
+  align-items: center !important;
+  border: 0 !important;
+  border-radius: 28px !important;
+  background-image: linear-gradient(135deg, #003b9a 0%, #0059d8 52%, #0073ff 100%) !important;
+  background-color: #0059d8 !important;
+  box-shadow: 0 24px 55px rgba(0, 59, 154, 0.28) !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"])::before,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"])::before,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp)::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background:
+    radial-gradient(circle at 74% 30%, rgba(255, 255, 255, 0.15), transparent 34%),
+    radial-gradient(circle at 84% 76%, rgba(0, 107, 255, 0.45), transparent 38%) !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) > *,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) > *,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) > * {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) h2,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) h2,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) h2 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: clamp(2.2rem, 3.2vw, 3.2rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.16 !important;
+  letter-spacing: -0.045em !important;
+  max-width: 760px !important;
+  margin-bottom: 1rem !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) p,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) p,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) p {
+  color: rgba(255, 255, 255, 0.86) !important;
+  opacity: 1 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+  font-weight: 400 !important;
+  max-width: 620px !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) span,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) span,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) span {
+  color: #fbbf24 !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) a,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) a,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a {
+  opacity: 1 !important;
+  border: 0 !important;
+  text-decoration: none !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 800 !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) a:not([href*="wa.me"]):not([href*="api.whatsapp.com"]),
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) a:not([href*="wa.me"]):not([href*="api.whatsapp.com"]),
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a:not([href*="wa.me"]):not([href*="api.whatsapp.com"]) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.7rem !important;
+  min-width: 232px !important;
+  min-height: 54px !important;
+  padding: 0.95rem 1.65rem !important;
+  border-radius: 10px !important;
+  background: #ffffff !important;
+  color: #003b9a !important;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16) !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) a[href*="wa.me"],
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) a[href*="api.whatsapp.com"],
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a[href*="wa.me"],
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a[href*="api.whatsapp.com"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.7rem !important;
+  min-width: 248px !important;
+  min-height: 54px !important;
+  padding: 0.95rem 1.65rem !important;
+  border-radius: 10px !important;
+  background: #059669 !important;
+  color: #ffffff !important;
+  box-shadow: 0 14px 30px rgba(5, 150, 105, 0.25) !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) a:not([href*="wa.me"]):not([href*="api.whatsapp.com"]) *,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) a:not([href*="wa.me"]):not([href*="api.whatsapp.com"]) *,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a:not([href*="wa.me"]):not([href*="api.whatsapp.com"]) * {
+  color: #003b9a !important;
+  fill: #003b9a !important;
+  opacity: 1 !important;
+}
+
+section:has(a[href*="wa.me"]) .rounded-3xl:has(a[href*="wa.me"]) a[href*="wa.me"] *,
+section:has(a[href*="api.whatsapp.com"]) .rounded-3xl:has(a[href*="api.whatsapp.com"]) a[href*="api.whatsapp.com"] *,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a[href*="wa.me"] *,
+section:has(.fa-whatsapp) .rounded-3xl:has(.fa-whatsapp) a[href*="api.whatsapp.com"] * {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Large CTA buttons matching your reference image */
+#sell-with-us .sell-cta-button-row {
+  gap: 2rem !important;
+  margin-top: 2.5rem !important;
+}
+
+#sell-with-us .sell-cta-big-call,
+#sell-with-us .sell-cta-big-whatsapp {
+  min-height: 120px !important;
+  height: 120px !important;
+  min-width: 496px !important;
+  padding: 0 3.75rem !important;
+  border-radius: 26px !important;
+  border: 0 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 28px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 1.35rem !important;
+  opacity: 1 !important;
+  text-decoration: none !important;
+  box-shadow: 0 22px 45px rgba(0, 23, 80, 0.18) !important;
+}
+
+#sell-with-us .sell-cta-big-call {
+  background: #ffffff !important;
+  color: #003b9a !important;
+}
+
+#sell-with-us .sell-cta-big-whatsapp {
+  background: #079b6f !important;
+  color: #ffffff !important;
+}
+
+#sell-with-us .sell-cta-big-call *,
+#sell-with-us .sell-cta-big-call i {
+  color: #003b9a !important;
+  fill: #003b9a !important;
+  opacity: 1 !important;
+}
+
+#sell-with-us .sell-cta-big-whatsapp *,
+#sell-with-us .sell-cta-big-whatsapp i {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  opacity: 1 !important;
+}
+
+#sell-with-us .sell-cta-big-call i,
+#sell-with-us .sell-cta-big-whatsapp i {
+  font-size: 32px !important;
+  line-height: 1 !important;
+}
+
+#sell-with-us .sell-cta-big-call:hover,
+#sell-with-us .sell-cta-big-whatsapp:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 26px 55px rgba(0, 23, 80, 0.24) !important;
+}
+
+@media (max-width: 1100px) {
+  #sell-with-us .sell-cta-big-call,
+  #sell-with-us .sell-cta-big-whatsapp {
+    min-width: 0 !important;
+    width: 100% !important;
+    max-width: 496px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  #sell-with-us .sell-cta-button-row {
+    gap: 1rem !important;
+  }
+
+  #sell-with-us .sell-cta-big-call,
+  #sell-with-us .sell-cta-big-whatsapp {
+    min-height: 78px !important;
+    height: 78px !important;
+    border-radius: 18px !important;
+    padding: 0 1.5rem !important;
+    font-size: 17px !important;
+    gap: 0.8rem !important;
+  }
+
+  #sell-with-us .sell-cta-big-call i,
+  #sell-with-us .sell-cta-big-whatsapp i {
+    font-size: 22px !important;
+  }
+}
+
+/* Smaller Sell/Exchange CTA buttons */
+#sell-with-us .sell-cta-button-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1rem !important;
+  margin-top: 2rem !important;
+  flex-wrap: wrap !important;
+}
+
+#sell-with-us .sell-cta-big-call,
+#sell-with-us .sell-cta-big-whatsapp {
+  width: auto !important;
+  min-width: 260px !important;
+  max-width: none !important;
+  height: 58px !important;
+  min-height: 58px !important;
+  padding: 0 1.7rem !important;
+  border-radius: 13px !important;
+  font-size: 0.95rem !important;
+  font-weight: 800 !important;
+  gap: 0.7rem !important;
+  line-height: 1 !important;
+}
+
+#sell-with-us .sell-cta-big-call i,
+#sell-with-us .sell-cta-big-whatsapp i {
+  font-size: 1.15rem !important;
+}
+
+#sell-with-us .sell-cta-big-call {
+  background: #ffffff !important;
+  color: #003b9a !important;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.16) !important;
+}
+
+#sell-with-us .sell-cta-whatsapp,
+#sell-with-us .sell-cta-big-whatsapp {
+  background: #079b6f !important;
+  color: #ffffff !important;
+  box-shadow: 0 12px 26px rgba(5, 150, 105, 0.24) !important;
+}
+
+@media (max-width: 768px) {
+  #sell-with-us .sell-cta-big-call,
+  #sell-with-us .sell-cta-big-whatsapp {
+    width: 100% !important;
+    min-width: 100% !important;
+    height: 56px !important;
+    min-height: 56px !important;
+    font-size: 0.9rem !important;
+    border-radius: 12px !important;
+  }
+}
